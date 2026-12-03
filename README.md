@@ -1,2 +1,2 @@
 # CIS617-Review-Analytics
-For Review Assignment (Using RAG AI Tool)
+For final Week Assignment (Contains All NoteBook Files; Week2 - Week7)
